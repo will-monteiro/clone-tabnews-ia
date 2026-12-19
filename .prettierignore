@@ -1,0 +1,4 @@
+.next/
+.agents/
+.claude/
+package-lock.json
