@@ -18,6 +18,12 @@
 - `npm run dev` — servidor de desenvolvimento.
 - `npm run build` — build de produção.
 - `npm run start` — servir o build de produção.
+- `npm test` — build de produção, servidor real, testes E2E (com banco real) e desligamento do servidor.
+
+## Banco de dados
+
+- PostgreSQL 19.0 local via Docker (`compose.yaml`), porta 5432.
+- Credenciais em `.env.development`.
 
 ## Estrutura
 
@@ -30,3 +36,4 @@
 
 - Manter o projeto o mais simples possível, com o mínimo de código necessário.
 - App Router em `app/`, componentes em JavaScript.
+- Toda rota deve ter um teste E2E que acessa o servidor e o banco de verdade, sem mocks.
