@@ -47,7 +47,7 @@ export default function Home() {
         textAlign: "center",
       }}
     >
-      <h1>Em manutenção</h1>
+      <h1>Em construção</h1>
       <p>Estamos nesse exato momento reconstruindo o TabNews.</p>
       <Suspense fallback={<p>&nbsp;</p>}>
         <TotalContents />
