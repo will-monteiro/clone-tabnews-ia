@@ -1,3 +1,4 @@
+import "./load-env.js";
 import { spawn } from "node:child_process";
 import net from "node:net";
 import path from "node:path";
