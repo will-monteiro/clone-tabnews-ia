@@ -11,7 +11,7 @@ export async function GET() {
   try {
     const { rows } = await database.query(`
       SELECT
-        'PostgreSQL 0.0' AS version,
+        version() AS version,
         current_setting('max_connections')::int AS max_connections,
         (
           SELECT count(*)::int
